@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Periodic Table Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Periodic Table Explorer</h1>
+    <div class="chem-bg">
+      <!-- SVG chemistry icons: beaker, test tube, burner -->
+      <svg width="100" height="100">
+        <rect x="10" y="60" width="35" height="30" rx="10" fill="#b3e0ff" />
+        <!-- add more SVG elements as you like -->
+      </svg>
+      <svg width="60" height="100">
+        <rect x="20" y="20" width="10" height="60" rx="5" fill="#a3ffd9" />
+      </svg>
+      <svg width="50" height="50">
+        <rect x="15" y="25" width="15" height="15" rx="2" fill="#ffd6cc" />
+        <ellipse cx="22" cy="23" rx="8" ry="4" fill="#ffb347" />
+      </svg>
+    </div>
+    <form id="searchForm">
+      <input type="text" id="searchInput" placeholder="Element name or atomic number" required>
+      <button type="submit">Search</button>
+    </form>
+    <div id="errorMsg"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
